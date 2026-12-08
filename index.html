@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RealToz documentation · RealToz Documentation</title>
+<meta name="description" content="A dynamic Django real-estate platform with a full Content Studio, commerce, services, newsletter and a mandatory Dakidarts license.">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html"><span class="mark">RT</span><span><strong>RealToz Documentation</strong><small>Version 1.0.0</small></span></a>
+  <div class="top-actions"><span class="pill">Django 5.2</span><span class="pill">Dakidarts®</span><label class="search"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><input id="docSearch" type="search" placeholder="Search docs…" aria-label="Search documentation"></label></div>
+</header>
+<div class="layout">
+  <aside class="side" aria-label="Documentation navigation">
+    <p class="side-label">Start</p>
+    <a href="index.html" class="active">Home</a>
+    <a href="overview.html" class="">Overview</a>
+    <p class="side-label">Build</p>
+    <a href="installation.html" class="">Installation</a>
+    <a href="configuration.html" class="">Configuration</a>
+    <a href="content-studio.html" class="">Content Studio</a>
+    <p class="side-label">Systems</p>
+    <a href="commerce.html" class="">Property & commerce</a>
+    <a href="newsletter.html" class="">Newsletter</a>
+    <a href="email-studio.html" class="">Email Studio</a>
+    <a href="operations.html" class="">Operations</a>
+    <p class="side-label">Release</p>
+    <a href="licensing.html" class="">Licensing</a>
+    <a href="distribution.html" class="">Distribution</a>
+    <a href="deployment.html" class="">Deployment</a>
+    <p class="side-label">Lookup</p>
+    <a href="reference.html" class="">Reference</a>
+    <a href="testing.html" class="">Testing</a>
+    <a href="updates.html" class="">Updates</a>
+  </aside>
+  <main class="main" id="main">
+    <span class="kicker">Start here</span>
+    <h1>RealToz documentation</h1>
+    <p class="summary">A dynamic Django real-estate platform with a full Content Studio, commerce, services, newsletter and a mandatory Dakidarts license.</p>
+    <nav class="toc" aria-label="On this page"><a href="#section-1">What this is</a><a href="#section-2">Start in five minutes</a><a href="#section-3">What is inside</a></nav>
+    <section class="section" id="section-1"><h2>What this is</h2><p>RealToz is a production Django application built from the RealToz HTML design. The public site, staff console and Content Studio are all database-driven. A buyer can rebrand it from <strong>Space → Settings</strong> without editing Python, templates or CSS.</p><p>The product ships as a <strong>Dakidarts®</strong> edition with mandatory licensing and as a <strong>Codester</strong> edition without the LicenseHub client. The demo is an environment, not a download.</p></section><section class="section" id="section-2"><h2>Start in five minutes</h2><pre><code>python3 -m venv .venv
+. .venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env
+python manage.py migrate
+python manage.py seed_realtoz --demo
+python manage.py runserver 8066</code></pre><p>Open <code>http://127.0.0.1:8066/</code> for the site and <code>/space/</code> for the console. The seed owner is <code>owner@realtoz.com</code> with the demo password printed by the seed command.</p></section><section class="section" id="section-3"><h2>What is inside</h2><div class='cards'><a class='card' href='overview.html'><strong>Product overview</strong><span>Every surface, app and workflow.</span></a><a class='card' href='content-studio.html'><strong>Content Studio</strong><span>The Shopify-style visual editor.</span></a><a class='card' href='commerce.html'><strong>Property & commerce</strong><span>Listings, projects, services, shop and payments.</span></a><a class='card' href='licensing.html'><strong>Licensing</strong><span>Why Dakidarts enforcement is mandatory.</span></a></div></section>
+  </main>
+</div>
+<footer class="footer"><span>RealToz documentation · Version 1.0.0</span><span>demo-realtoz.dakidarts.com · realtoz.dakidarts.com</span></footer>
+<script>
+(function(){
+  var input=document.getElementById('docSearch');
+  if(!input) return;
+  var links=Array.prototype.slice.call(document.querySelectorAll('.side a'));
+  input.addEventListener('input',function(){
+    var q=input.value.trim().toLowerCase();
+    links.forEach(function(link){link.style.display=!q||link.textContent.toLowerCase().indexOf(q)!==-1?'block':'none';});
+  });
+})();
+</script>
+</body>
+</html>

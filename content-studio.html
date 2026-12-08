@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Content Studio · RealToz Documentation</title>
+<meta name="description" content="A Shopify-style visual editor with structure rail, live preview and a rich inspector.">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html"><span class="mark">RT</span><span><strong>RealToz Documentation</strong><small>Version 1.0.0</small></span></a>
+  <div class="top-actions"><span class="pill">Django 5.2</span><span class="pill">Dakidarts®</span><label class="search"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><input id="docSearch" type="search" placeholder="Search docs…" aria-label="Search documentation"></label></div>
+</header>
+<div class="layout">
+  <aside class="side" aria-label="Documentation navigation">
+    <p class="side-label">Start</p>
+    <a href="index.html" class="">Home</a>
+    <a href="overview.html" class="">Overview</a>
+    <p class="side-label">Build</p>
+    <a href="installation.html" class="">Installation</a>
+    <a href="configuration.html" class="">Configuration</a>
+    <a href="content-studio.html" class="active">Content Studio</a>
+    <p class="side-label">Systems</p>
+    <a href="commerce.html" class="">Property & commerce</a>
+    <a href="newsletter.html" class="">Newsletter</a>
+    <a href="email-studio.html" class="">Email Studio</a>
+    <a href="operations.html" class="">Operations</a>
+    <p class="side-label">Release</p>
+    <a href="licensing.html" class="">Licensing</a>
+    <a href="distribution.html" class="">Distribution</a>
+    <a href="deployment.html" class="">Deployment</a>
+    <p class="side-label">Lookup</p>
+    <a href="reference.html" class="">Reference</a>
+    <a href="testing.html" class="">Testing</a>
+    <a href="updates.html" class="">Updates</a>
+  </aside>
+  <main class="main" id="main">
+    <span class="kicker">The editor</span>
+    <h1>Content Studio</h1>
+    <p class="summary">A Shopify-style visual editor with structure rail, live preview and a rich inspector.</p>
+    <nav class="toc" aria-label="On this page"><a href="#section-1">Layout</a><a href="#section-2">Sections</a><a href="#section-3">Draft and publish</a><a href="#section-4">Translations</a><a href="#section-5">Adding a section</a></nav>
+    <section class="section" id="section-1"><h2>Layout</h2><div class='split'><div><h3>Top bar</h3><p>Page picker, status, desktop/tablet/mobile preview, undo/redo, language, editor theme, refresh, save state, view live, discard, save and publish.</p><h3>Left rail</h3><p>Sections, theme tokens, SEO, history, page settings, media and navigation.</p><h3>Structure panel</h3><p>Header entry, draggable section tree, add-section library, footer entry. Search filters the tree.</p></div><div><h3>Centre</h3><p>Same-origin preview at 1440 / 820 / 390px, fit or 100% zoom. Click a section to select it.</p><h3>Inspector</h3><p>Fields grouped by Content, Data, Media, Actions, Layout and Style. Repeater add/remove/move, link and icon controls, media picker, inline WYSIWYG.</p><h3>Dialogs</h3><p>Searchable section library with categories and reusable sections; save-as-reusable modal.</p></div></div></section><section class="section" id="section-2"><h2>Sections</h2><p>Every public block is a section type declared in <code>apps/cms/sections.py</code> and rendered by one template in <code>templates/sections/</code>. The registry drives defaults, the inspector, translation keys and the renderer. A section can pull properties, projects, services, products, journal posts, advisors, testimonials, stats, process steps, FAQs or offices from the database.</p></section><section class="section" id="section-3"><h2>Draft and publish</h2><ul><li>Saves are drafts; the public site stays unchanged.</li><li>Publishing copies the draft to the live page and writes a revision.</li><li>Discard restores the published version.</li><li>Schedule publishes the saved draft at the chosen time.</li><li>Restoring a revision publishes it and writes a new revision.</li><li>The preview accepts <code>draft=1</code>, <code>lang=</code> and <code>theme=</code>.</li></ul></section><section class="section" id="section-4"><h2>Translations</h2><p>Switch the top-bar language to edit section copy in French, Spanish, German, Portuguese or Arabic. Empty translated fields fall back to English. Page titles and SEO live in the page translations; section fields live in section translations. The Translations page shows coverage.</p></section><section class="section" id="section-5"><h2>Adding a section</h2><ol><li>Add a definition with a stable key, category, icon, description and fields.</li><li>Add <code>templates/sections/&lt;key&gt;.html</code>.</li><li>If it needs records, add a loader in <code>apps/cms/renderer.py</code>.</li><li>Seed it into the starter page and run the tests.</li></ol></section>
+  </main>
+</div>
+<footer class="footer"><span>RealToz documentation · Version 1.0.0</span><span>demo-realtoz.dakidarts.com · realtoz.dakidarts.com</span></footer>
+<script>
+(function(){
+  var input=document.getElementById('docSearch');
+  if(!input) return;
+  var links=Array.prototype.slice.call(document.querySelectorAll('.side a'));
+  input.addEventListener('input',function(){
+    var q=input.value.trim().toLowerCase();
+    links.forEach(function(link){link.style.display=!q||link.textContent.toLowerCase().indexOf(q)!==-1?'block':'none';});
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Newsletter &amp; email · RealToz Documentation</title>
+<meta name="description" content="Double opt-in audience, segments and a first-party Email Studio.">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html"><span class="mark">RT</span><span><strong>RealToz Documentation</strong><small>Version 1.0.0</small></span></a>
+  <div class="top-actions"><span class="pill">Django 5.2</span><span class="pill">Dakidarts®</span><label class="search"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><input id="docSearch" type="search" placeholder="Search docs…" aria-label="Search documentation"></label></div>
+</header>
+<div class="layout">
+  <aside class="side" aria-label="Documentation navigation">
+    <p class="side-label">Start</p>
+    <a href="index.html" class="">Home</a>
+    <a href="overview.html" class="">Overview</a>
+    <p class="side-label">Build</p>
+    <a href="installation.html" class="">Installation</a>
+    <a href="configuration.html" class="">Configuration</a>
+    <a href="content-studio.html" class="">Content Studio</a>
+    <p class="side-label">Systems</p>
+    <a href="commerce.html" class="">Property & commerce</a>
+    <a href="newsletter.html" class="active">Newsletter</a>
+    <a href="email-studio.html" class="">Email Studio</a>
+    <a href="operations.html" class="">Operations</a>
+    <p class="side-label">Release</p>
+    <a href="licensing.html" class="">Licensing</a>
+    <a href="distribution.html" class="">Distribution</a>
+    <a href="deployment.html" class="">Deployment</a>
+    <p class="side-label">Lookup</p>
+    <a href="reference.html" class="">Reference</a>
+    <a href="testing.html" class="">Testing</a>
+    <a href="updates.html" class="">Updates</a>
+  </aside>
+  <main class="main" id="main">
+    <span class="kicker">Audience</span>
+    <h1>Newsletter &amp; email</h1>
+    <p class="summary">Double opt-in audience, segments and a first-party Email Studio.</p>
+    <nav class="toc" aria-label="On this page"><a href="#section-1">Lists and segments</a><a href="#section-2">Email Studio</a><a href="#section-3">Providers</a><a href="#section-4">Tracking and consent</a></nav>
+    <section class="section" id="section-1"><h2>Lists and segments</h2><p>Lists have names, descriptions and double opt-in policy. Segments are reusable JSON rules over status, list, tag and source. Subscribers store consent IP, confirmation and unsubscribe timestamps, source, tags and delivery history.</p></section><section class="section" id="section-2"><h2>Email Studio</h2><p>Templates are built from heading, paragraph, image, button, quote, divider, spacer, columns and footer blocks. The editor shows the block list, inspector and a live preview. Campaigns select a template, lists or a segment, sender identity, reply-to, open/click tracking and a schedule.</p></section><section class="section" id="section-3"><h2>Providers</h2><p>SMTP, SendGrid, Mailgun, Postmark, Amazon SES or console. Test sends report the real provider response. Django transactional mail goes through the active provider and is logged in the delivery log.</p></section><section class="section" id="section-4"><h2>Tracking and consent</h2><p>First-party open pixel and click redirects update recipient, campaign and link telemetry. An unsubscribe link is generated for every subscriber. Test sends never mark a campaign as sent.</p></section>
+  </main>
+</div>
+<footer class="footer"><span>RealToz documentation · Version 1.0.0</span><span>demo-realtoz.dakidarts.com · realtoz.dakidarts.com</span></footer>
+<script>
+(function(){
+  var input=document.getElementById('docSearch');
+  if(!input) return;
+  var links=Array.prototype.slice.call(document.querySelectorAll('.side a'));
+  input.addEventListener('input',function(){
+    var q=input.value.trim().toLowerCase();
+    links.forEach(function(link){link.style.display=!q||link.textContent.toLowerCase().indexOf(q)!==-1?'block':'none';});
+  });
+})();
+</script>
+</body>
+</html>

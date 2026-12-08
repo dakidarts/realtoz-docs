@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support, notifications &amp; analytics · RealToz Documentation</title>
+<meta name="description" content="The staff inbox, telemetry and audit trail.">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html"><span class="mark">RT</span><span><strong>RealToz Documentation</strong><small>Version 1.0.0</small></span></a>
+  <div class="top-actions"><span class="pill">Django 5.2</span><span class="pill">Dakidarts®</span><label class="search"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><input id="docSearch" type="search" placeholder="Search docs…" aria-label="Search documentation"></label></div>
+</header>
+<div class="layout">
+  <aside class="side" aria-label="Documentation navigation">
+    <p class="side-label">Start</p>
+    <a href="index.html" class="">Home</a>
+    <a href="overview.html" class="">Overview</a>
+    <p class="side-label">Build</p>
+    <a href="installation.html" class="">Installation</a>
+    <a href="configuration.html" class="">Configuration</a>
+    <a href="content-studio.html" class="">Content Studio</a>
+    <p class="side-label">Systems</p>
+    <a href="commerce.html" class="">Property & commerce</a>
+    <a href="newsletter.html" class="">Newsletter</a>
+    <a href="email-studio.html" class="">Email Studio</a>
+    <a href="operations.html" class="active">Operations</a>
+    <p class="side-label">Release</p>
+    <a href="licensing.html" class="">Licensing</a>
+    <a href="distribution.html" class="">Distribution</a>
+    <a href="deployment.html" class="">Deployment</a>
+    <p class="side-label">Lookup</p>
+    <a href="reference.html" class="">Reference</a>
+    <a href="testing.html" class="">Testing</a>
+    <a href="updates.html" class="">Updates</a>
+  </aside>
+  <main class="main" id="main">
+    <span class="kicker">Operations</span>
+    <h1>Support, notifications &amp; analytics</h1>
+    <p class="summary">The staff inbox, telemetry and audit trail.</p>
+    <nav class="toc" aria-label="On this page"><a href="#section-1">Contact and support</a><a href="#section-2">Notifications</a><a href="#section-3">Analytics</a><a href="#section-4">Audit</a></nav>
+    <section class="section" id="section-1"><h2>Contact and support</h2><p>The public contact form creates a contact submission, sends an acknowledgement and notifies staff. A message can be replied to or promoted into a ticket. Tickets have reference, access token, category, priority, SLA target, first response, assignee, satisfaction and a threaded conversation. Canned replies speed up the inbox.</p></section><section class="section" id="section-2"><h2>Notifications</h2><p>Staff notifications are created for viewings, inquiries, orders, payments, service briefs, proposals, comments, reviews and support. The top-bar mapping shows unread counts. The centre supports read and mark-all-read.</p></section><section class="section" id="section-3"><h2>Analytics</h2><p>First-party pageviews capture path, session, referrer, UTM, device, browser, OS, language, duration and status. Named events cover search, filters, property views, saves, viewings, inquiries, service briefs, cart, checkout, newsletter, contact, chat, share and banners. No advertising pixels or third-party analytics scripts.</p></section><section class="section" id="section-4"><h2>Audit</h2><p><code>AuditLog.record()</code> stores actor, action, model, object, summary, changes, IP and user agent. Every privileged console mutation should call it.</p></section>
+  </main>
+</div>
+<footer class="footer"><span>RealToz documentation · Version 1.0.0</span><span>demo-realtoz.dakidarts.com · realtoz.dakidarts.com</span></footer>
+<script>
+(function(){
+  var input=document.getElementById('docSearch');
+  if(!input) return;
+  var links=Array.prototype.slice.call(document.querySelectorAll('.side a'));
+  input.addEventListener('input',function(){
+    var q=input.value.trim().toLowerCase();
+    links.forEach(function(link){link.style.display=!q||link.textContent.toLowerCase().indexOf(q)!==-1?'block':'none';});
+  });
+})();
+</script>
+</body>
+</html>

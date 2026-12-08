@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Configuration · RealToz Documentation</title>
+<meta name="description" content="Brand, theme, contact, SEO, providers, storage and feature flags — all from the console.">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html"><span class="mark">RT</span><span><strong>RealToz Documentation</strong><small>Version 1.0.0</small></span></a>
+  <div class="top-actions"><span class="pill">Django 5.2</span><span class="pill">Dakidarts®</span><label class="search"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><input id="docSearch" type="search" placeholder="Search docs…" aria-label="Search documentation"></label></div>
+</header>
+<div class="layout">
+  <aside class="side" aria-label="Documentation navigation">
+    <p class="side-label">Start</p>
+    <a href="index.html" class="">Home</a>
+    <a href="overview.html" class="">Overview</a>
+    <p class="side-label">Build</p>
+    <a href="installation.html" class="">Installation</a>
+    <a href="configuration.html" class="active">Configuration</a>
+    <a href="content-studio.html" class="">Content Studio</a>
+    <p class="side-label">Systems</p>
+    <a href="commerce.html" class="">Property & commerce</a>
+    <a href="newsletter.html" class="">Newsletter</a>
+    <a href="email-studio.html" class="">Email Studio</a>
+    <a href="operations.html" class="">Operations</a>
+    <p class="side-label">Release</p>
+    <a href="licensing.html" class="">Licensing</a>
+    <a href="distribution.html" class="">Distribution</a>
+    <a href="deployment.html" class="">Deployment</a>
+    <p class="side-label">Lookup</p>
+    <a href="reference.html" class="">Reference</a>
+    <a href="testing.html" class="">Testing</a>
+    <a href="updates.html" class="">Updates</a>
+  </aside>
+  <main class="main" id="main">
+    <span class="kicker">Make it yours</span>
+    <h1>Configuration</h1>
+    <p class="summary">Brand, theme, contact, SEO, providers, storage and feature flags — all from the console.</p>
+    <nav class="toc" aria-label="On this page"><a href="#section-1">Settings tabs</a><a href="#section-2">Brand tokens</a><a href="#section-3">Secrets are write-only</a></nav>
+    <section class="section" id="section-1"><h2>Settings tabs</h2><ul><li><strong>Identity:</strong> names, tagline, description, domain, logo, dark logo, favicon, social image.</li><li><strong>Theme:</strong> brand/accent/surface/ink/line tokens for light and dark, fonts, radius, default theme, custom CSS.</li><li><strong>Contact:</strong> email, support email, phone, WhatsApp, address, areas, currency, hours.</li><li><strong>SEO:</strong> title pattern, description, social image, verification and trusted head/body markup.</li><li><strong>Features:</strong> toggle properties, projects, services, shop, journal, newsletter, contact, views, wishlist, chat, reviews, comments, maintenance.</li><li><strong>Commerce:</strong> order prefix, stock threshold, shipping, tax, pickup, checkout note.</li><li><strong>Authentication:</strong> Google, LinkedIn, GitHub and Apple clients.</li><li><strong>Payments:</strong> Stripe, PayPal and Flutterwave keys and webhook secrets with real credential tests.</li><li><strong>Storage &amp; CDN:</strong> local disk or S3, custom domain and CloudFront.</li><li><strong>Email:</strong> provider workbench, SMTP/API settings and delivery log.</li><li><strong>Support:</strong> first-response target, hours, auto-acknowledgement.</li><li><strong>Advanced:</strong> maintenance, demo notice and content translations.</li></ul></section><section class="section" id="section-2"><h2>Brand tokens</h2><p>Brand copy supports <code>{brand}</code>, <code>{short_name}</code>, <code>{legal_name}</code>, <code>{tagline}</code>, <code>{description}</code>, <code>{city}</code>, <code>{address}</code>, <code>{email}</code>, <code>{support_email}</code>, <code>{phone}</code>, <code>{domain}</code>, <code>{founded_year}</code> and <code>{hours}</code>.</p></section><section class="section" id="section-3"><h2>Secrets are write-only</h2><p>Provider secrets are encrypted at rest and never rendered back. Leave a secret field blank to preserve the existing value. Replacing a key is an explicit action.</p></section>
+  </main>
+</div>
+<footer class="footer"><span>RealToz documentation · Version 1.0.0</span><span>demo-realtoz.dakidarts.com · realtoz.dakidarts.com</span></footer>
+<script>
+(function(){
+  var input=document.getElementById('docSearch');
+  if(!input) return;
+  var links=Array.prototype.slice.call(document.querySelectorAll('.side a'));
+  input.addEventListener('input',function(){
+    var q=input.value.trim().toLowerCase();
+    links.forEach(function(link){link.style.display=!q||link.textContent.toLowerCase().indexOf(q)!==-1?'block':'none';});
+  });
+})();
+</script>
+</body>
+</html>

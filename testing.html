@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Testing &amp; quality · RealToz Documentation</title>
+<meta name="description" content="The suite, the manual checklist and the content health gate.">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html"><span class="mark">RT</span><span><strong>RealToz Documentation</strong><small>Version 1.0.0</small></span></a>
+  <div class="top-actions"><span class="pill">Django 5.2</span><span class="pill">Dakidarts®</span><label class="search"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><input id="docSearch" type="search" placeholder="Search docs…" aria-label="Search documentation"></label></div>
+</header>
+<div class="layout">
+  <aside class="side" aria-label="Documentation navigation">
+    <p class="side-label">Start</p>
+    <a href="index.html" class="">Home</a>
+    <a href="overview.html" class="">Overview</a>
+    <p class="side-label">Build</p>
+    <a href="installation.html" class="">Installation</a>
+    <a href="configuration.html" class="">Configuration</a>
+    <a href="content-studio.html" class="">Content Studio</a>
+    <p class="side-label">Systems</p>
+    <a href="commerce.html" class="">Property & commerce</a>
+    <a href="newsletter.html" class="">Newsletter</a>
+    <a href="email-studio.html" class="">Email Studio</a>
+    <a href="operations.html" class="">Operations</a>
+    <p class="side-label">Release</p>
+    <a href="licensing.html" class="">Licensing</a>
+    <a href="distribution.html" class="">Distribution</a>
+    <a href="deployment.html" class="">Deployment</a>
+    <p class="side-label">Lookup</p>
+    <a href="reference.html" class="">Reference</a>
+    <a href="testing.html" class="active">Testing</a>
+    <a href="updates.html" class="">Updates</a>
+  </aside>
+  <main class="main" id="main">
+    <span class="kicker">Verify</span>
+    <h1>Testing &amp; quality</h1>
+    <p class="summary">The suite, the manual checklist and the content health gate.</p>
+    <nav class="toc" aria-label="On this page"><a href="#section-1">Automated</a><a href="#section-2">Manual</a><a href="#section-3">Content health</a></nav>
+    <section class="section" id="section-1"><h2>Automated</h2><pre><code>python manage.py check
+python manage.py makemigrations --check --dry-run
+python manage.py test tests -v 2
+python manage.py collectstatic --noinput</code></pre><p>Tests cover brand tokens, locales/RTL, signed edition markers, CMS render/draft/publish/revision, properties and viewings, services and proposals, cart/checkout/orders, newsletter/campaign tracking, Stripe webhooks, license gates and domain lock, accounts, support, media upload.</p></section><section class="section" id="section-2"><h2>Manual</h2><ul><li>Public pages, filters, sort, pagination, forms.</li><li>Theme persistence, offcanvas, chat, language switch, RTL.</li><li>Editor add/reorder/duplicate/hide/delete, autosave, publish, history, media, reusable, theme, SEO.</li><li>Every console list paginates with thumbnails or icon tiles.</li><li>Settings tabs save; providers test; email sends; campaign sends; support replies; order refund.</li><li>No console errors, no gradients, no dots, no pulse.</li></ul></section><section class="section" id="section-3"><h2>Content health</h2><p><code>/space/content-health/</code> flags empty pages, missing SEO, unpublished drafts and overdue schedules. Treat it as a pre-launch gate.</p></section>
+  </main>
+</div>
+<footer class="footer"><span>RealToz documentation · Version 1.0.0</span><span>demo-realtoz.dakidarts.com · realtoz.dakidarts.com</span></footer>
+<script>
+(function(){
+  var input=document.getElementById('docSearch');
+  if(!input) return;
+  var links=Array.prototype.slice.call(document.querySelectorAll('.side a'));
+  input.addEventListener('input',function(){
+    var q=input.value.trim().toLowerCase();
+    links.forEach(function(link){link.style.display=!q||link.textContent.toLowerCase().indexOf(q)!==-1?'block':'none';});
+  });
+})();
+</script>
+</body>
+</html>

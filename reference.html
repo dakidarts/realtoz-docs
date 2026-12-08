@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reference · RealToz Documentation</title>
+<meta name="description" content="Routes, apps, commands and data attributes.">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Instrument+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="brand" href="index.html"><span class="mark">RT</span><span><strong>RealToz Documentation</strong><small>Version 1.0.0</small></span></a>
+  <div class="top-actions"><span class="pill">Django 5.2</span><span class="pill">Dakidarts®</span><label class="search"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><input id="docSearch" type="search" placeholder="Search docs…" aria-label="Search documentation"></label></div>
+</header>
+<div class="layout">
+  <aside class="side" aria-label="Documentation navigation">
+    <p class="side-label">Start</p>
+    <a href="index.html" class="">Home</a>
+    <a href="overview.html" class="">Overview</a>
+    <p class="side-label">Build</p>
+    <a href="installation.html" class="">Installation</a>
+    <a href="configuration.html" class="">Configuration</a>
+    <a href="content-studio.html" class="">Content Studio</a>
+    <p class="side-label">Systems</p>
+    <a href="commerce.html" class="">Property & commerce</a>
+    <a href="newsletter.html" class="">Newsletter</a>
+    <a href="email-studio.html" class="">Email Studio</a>
+    <a href="operations.html" class="">Operations</a>
+    <p class="side-label">Release</p>
+    <a href="licensing.html" class="">Licensing</a>
+    <a href="distribution.html" class="">Distribution</a>
+    <a href="deployment.html" class="">Deployment</a>
+    <p class="side-label">Lookup</p>
+    <a href="reference.html" class="active">Reference</a>
+    <a href="testing.html" class="">Testing</a>
+    <a href="updates.html" class="">Updates</a>
+  </aside>
+  <main class="main" id="main">
+    <span class="kicker">Lookup</span>
+    <h1>Reference</h1>
+    <p class="summary">Routes, apps, commands and data attributes.</p>
+    <nav class="toc" aria-label="On this page"><a href="#section-1">Apps</a><a href="#section-2">Console routes</a><a href="#section-3">Commands</a><a href="#section-4">Data attributes</a></nav>
+    <section class="section" id="section-1"><h2>Apps</h2><p><code>core</code>, <code>accounts</code>, <code>cms</code>, <code>media_library</code>, <code>people</code>, <code>properties</code>, <code>projects</code>, <code>services</code>, <code>catalog</code>, <code>journal</code>, <code>analytics</code>, <code>notifications</code>, <code>newsletter</code>, <code>banners</code>, <code>payments</code>, <code>support</code>, <code>dashboard</code>, <code>licensing</code>.</p></section><section class="section" id="section-2"><h2>Console routes</h2><p><code>/space/</code>, <code>/space/analytics/</code>, <code>/space/settings/</code>, <code>/space/studio/</code>, <code>/space/studio/pages/&lt;uuid&gt;/</code>, <code>/space/studio/media/</code>, <code>/space/properties/</code>, <code>/space/projects/</code>, <code>/space/services/</code>, <code>/space/products/</code>, <code>/space/orders/</code>, <code>/space/payments/</code>, <code>/space/newsletter/</code>, <code>/space/tickets/</code>, <code>/space/audit/</code>, <code>/space/license/</code>.</p></section><section class="section" id="section-3"><h2>Commands</h2><p><code>seed_realtoz</code>, <code>check_license</code>, <code>publish_scheduled_pages</code>, <code>send_scheduled_campaigns</code>, <code>check_subscriptions</code>, <code>sync_site_url</code>.</p></section><section class="section" id="section-4"><h2>Data attributes</h2><p>Filtering and UI contracts: <code>data-filter-root</code>, <code>data-filter-item</code>, <code>data-filter-chip</code>, <code>data-filter-key</code>, <code>data-filter-value</code>, <code>data-filter-count</code>, <code>data-empty-state</code>, <code>data-sort</code>, <code>data-property-item</code>, <code>data-property-card</code>, <code>data-property-grid</code>, <code>data-property-search</code>, <code>data-status-filter</code>, <code>data-status</code>, <code>data-type</code>, <code>data-location</code>, <code>data-price</code>, <code>data-categories</code>, <code>data-tags</code>, <code>data-search</code>, <code>data-order</code>.</p></section>
+  </main>
+</div>
+<footer class="footer"><span>RealToz documentation · Version 1.0.0</span><span>demo-realtoz.dakidarts.com · realtoz.dakidarts.com</span></footer>
+<script>
+(function(){
+  var input=document.getElementById('docSearch');
+  if(!input) return;
+  var links=Array.prototype.slice.call(document.querySelectorAll('.side a'));
+  input.addEventListener('input',function(){
+    var q=input.value.trim().toLowerCase();
+    links.forEach(function(link){link.style.display=!q||link.textContent.toLowerCase().indexOf(q)!==-1?'block':'none';});
+  });
+})();
+</script>
+</body>
+</html>
