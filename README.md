@@ -2,7 +2,7 @@
 
 **Property with perspective.** A complete, dynamically branded real-estate platform built with Django 5.2 — public website, client account centre, staff console, Content Studio, Email Studio, Banner Studio, media library, commerce, services, newsletter, support, analytics and licensing.
 
-![Django 5.2](assets/badges/django.svg) ![Python 3.12+](assets/badges/python.svg) ![Tests 428 passing](assets/badges/tests.svg) ![Locales 6 · RTL](assets/badges/locales.svg) ![Version 1.0.0](assets/badges/version.svg) ![Editions Dakidarts® · Codester](assets/badges/edition.svg) ![Maps Google · OpenStreetMap](assets/badges/maps.svg) ![Responsive Desktop · Mobile](assets/badges/responsive.svg)
+![Django 5.2](assets/badges/django.svg) ![Python 3.12+](assets/badges/python.svg) ![Tests 436 passing](assets/badges/tests.svg) ![Locales 6 · RTL](assets/badges/locales.svg) ![Version 1.0.0](assets/badges/version.svg) ![Editions Dakidarts® · Codester](assets/badges/edition.svg) ![Maps Google · OpenStreetMap](assets/badges/maps.svg) ![Responsive Desktop · Mobile](assets/badges/responsive.svg)
 
 ## Overview
 
@@ -12,7 +12,7 @@ RealToz is built from the RealToz design system and is fully database-driven. Bu
 - **Content Studio** with live preview at 1440 / 820 / 390, structure rail, inspector, WYSIWYG fields, media picker, revisions, reusable sections, section library previews and theme/SEO/page settings.
 - **Email Studio** rebuilt as a CMS-style block editor with WYSIWYG blocks, more campaign templates and editable transactional/platform emails honoured at runtime.
 - **Banner Studio** with 12 templates including popup variants, WYSIWYG body copy, scheduling, targeting, impressions and click telemetry.
-- **Media library** with a right-side asset drawer showing telemetry, usage across content, variants, activity and real actions.
+- **Media library and shared image lightbox** with a right-side asset drawer showing telemetry, usage across content, variants, activity and real actions, plus a responsive full-image lightbox for public galleries and media previews with zoom, pan, keyboard and touch controls.
 - **Maps** using Google Maps Embed API when `GOOGLE_MAPS_EMBED_KEY` is configured and OpenStreetMap embed/fallback otherwise.
 - **Account centre** with a left-panel navigation for profile, saved homes, saved searches, wishlist, orders, viewings, service briefs, support tickets, notifications, connections and security.
 - **Structured console editors** replacing raw JSON textareas for translations, lists, galleries, social links, specs and segment rules.
@@ -29,6 +29,7 @@ RealToz is built from the RealToz design system and is fully database-driven. Bu
 | [![Mega menu](assets/screenshots/mega-menu.png)](assets/screenshots/mega-menu.png) **Mega menu** | Explore mega menu with image cards for every menu item and a featured panel. |
 | [![Property search](assets/screenshots/properties.png)](assets/screenshots/properties.png) **Property search** | Search icon wired inside the keyword filter, with type, location and budget filters. |
 | [![Property detail](assets/screenshots/property-detail.png)](assets/screenshots/property-detail.png) **Property detail** | Detail header with price, badges, gallery and the enquiry sidebar. |
+| [![Image lightbox](assets/screenshots/lightbox.png)](assets/screenshots/lightbox.png) **Image lightbox** | Full image preview with zoom, previous/next, thumbnails, download and open-original controls on desktop and mobile. |
 | [![Location map](assets/screenshots/property-map.png)](assets/screenshots/property-map.png) **Location map** | OpenStreetMap fallback when Google Maps isn't configured; Google Maps Embed API is used when configured. |
 | [![Footer & newsletter](assets/screenshots/footer-newsletter.png)](assets/screenshots/footer-newsletter.png) **Footer & newsletter** | Footer strip banner, inline newsletter form and footer links. |
 
