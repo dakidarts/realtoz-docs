@@ -18,7 +18,7 @@
 <div class="layout">
   <aside class="side" aria-label="Documentation navigation">
     <p class="side-label">Start</p>
-    <a href="index.html" class="">Home</a>
+    <a href="index.html" class="">README</a>
     <a href="overview.html" class="">Overview</a>
     <p class="side-label">Build</p>
     <a href="installation.html" class="">Installation</a>
@@ -45,8 +45,9 @@
     <nav class="toc" aria-label="On this page"><a href="#section-1">Build commands</a><a href="#section-2">What the builder does</a><a href="#section-3">Demo deployment</a></nav>
     <section class="section" id="section-1"><h2>Build commands</h2><pre><code>DAKIDARTS_EDITION_SIGNING_KEY=... python scripts/build_distribution.py --edition dakidarts
 python scripts/build_distribution.py --edition codester
+python scripts/build_distribution.py --edition demo
 
-python scripts/build_documentation.py</code></pre></section><section class="section" id="section-2"><h2>What the builder does</h2><ul><li>Copies tracked files only.</li><li>Writes a signed, locked edition marker for Dakidarts.</li><li>Writes the matching public verification key.</li><li>Removes licensing paths and routes for Codester.</li><li>Writes <code>EDITION.txt</code> and a matching <code>.env.example</code>.</li><li>Runs <code>manage.py check</code> before zipping.</li></ul></section><section class="section" id="section-3"><h2>Demo deployment</h2><p>The demo lives at <code>/home/dakid/djapps/realtoz</code> on the Dakidarts VPS, Gunicorn on <code>127.0.0.1:8066</code>, Nginx at <code>https://demo-realtoz.dakidarts.com</code>. Docs publish at <code>https://realtoz.dakidarts.com</code>.</p></section>
+python scripts/build_documentation.py</code></pre><p>Use <code>--edition all</code> to build all three archives. The demo archive is a read-only preview environment (<code>REALTOZ_ENV=demo</code>) with no LicenseHub client; it is not advertised as a buyer download.</p></section><section class="section" id="section-2"><h2>What the builder does</h2><ul><li>Copies tracked files only.</li><li>Writes a signed, locked edition marker for Dakidarts.</li><li>Writes the matching public verification key.</li><li>Removes licensing paths and routes for Codester.</li><li>Writes <code>EDITION.txt</code> and a matching <code>.env.example</code>.</li><li>Runs <code>manage.py check</code> before zipping.</li></ul></section><section class="section" id="section-3"><h2>Demo deployment</h2><p>The demo lives at <code>/home/dakid/djapps/realtoz</code> on the Dakidarts VPS, Gunicorn on <code>127.0.0.1:8066</code>, Nginx at <code>https://demo-realtoz.dakidarts.com</code>. Docs publish at <code>https://realtoz.dakidarts.com</code>.</p></section>
   </main>
 </div>
 <footer class="footer"><span>RealToz documentation · Version 1.0.0</span><span>demo-realtoz.dakidarts.com · realtoz.dakidarts.com</span></footer>
