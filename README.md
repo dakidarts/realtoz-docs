@@ -2,7 +2,7 @@
 
 **Property with perspective.** A complete, dynamically branded real-estate platform built with Django 5.2 — public website, client account centre, staff console, Content Studio, Email Studio, Banner Studio, media library, commerce, services, newsletter, support, analytics and licensing.
 
-![Django 5.2](assets/badges/django.svg) ![Python 3.12+](assets/badges/python.svg) ![Tests 436 passing](assets/badges/tests.svg) ![Locales 6 · RTL](assets/badges/locales.svg) ![Version 1.0.0](assets/badges/version.svg) ![Editions Dakidarts® · Codester](assets/badges/edition.svg) ![Maps Google · OpenStreetMap](assets/badges/maps.svg) ![Responsive Desktop · Mobile](assets/badges/responsive.svg)
+![Django 5.2](assets/badges/django.svg) ![Python 3.12+](assets/badges/python.svg) ![Tests 444 passing](assets/badges/tests.svg) ![Locales 6 · RTL](assets/badges/locales.svg) ![Version 1.0.0](assets/badges/version.svg) ![Editions Dakidarts® · Codester](assets/badges/edition.svg) ![Maps Google · OpenStreetMap](assets/badges/maps.svg) ![Responsive Desktop · Mobile](assets/badges/responsive.svg)
 
 ## Overview
 
@@ -13,6 +13,7 @@ RealToz is built from the RealToz design system and is fully database-driven. Bu
 - **Email Studio** rebuilt as a CMS-style block editor with WYSIWYG blocks, more campaign templates and editable transactional/platform emails honoured at runtime.
 - **Banner Studio** with 12 templates including popup variants, WYSIWYG body copy, scheduling, targeting, impressions and click telemetry.
 - **Media library and shared image lightbox** with a right-side asset drawer showing telemetry, usage across content, variants, activity and real actions, plus a responsive full-image lightbox for public galleries and media previews with zoom, pan, keyboard and touch controls.
+- **Public newsletters and banners**: the home feature banner overlays the hero, and newsletter signup surfaces (footer band, newsletter panel and article sidebar) share a polished, responsive, flat design with working inline forms and no duplicate footer signup.
 - **Maps** using Google Maps Embed API when `GOOGLE_MAPS_EMBED_KEY` is configured and OpenStreetMap embed/fallback otherwise.
 - **Account centre** with a left-panel navigation for profile, saved homes, saved searches, wishlist, orders, viewings, service briefs, support tickets, notifications, connections and security.
 - **Structured console editors** replacing raw JSON textareas for translations, lists, galleries, social links, specs and segment rules.
@@ -25,13 +26,14 @@ RealToz is built from the RealToz design system and is fully database-driven. Bu
 
 | Screenshot | What it shows |
 | --- | --- |
-| [![Public home](assets/screenshots/home.png)](assets/screenshots/home.png) **Public home** | Announcement top bar, navigation, home hero and property discovery. |
+| [![Public home](assets/screenshots/home.png)](assets/screenshots/home.png) **Public home** | Announcement top bar, navigation, home hero with the feature banner overlaid on the hero and property discovery. |
 | [![Mega menu](assets/screenshots/mega-menu.png)](assets/screenshots/mega-menu.png) **Mega menu** | Explore mega menu with image cards for every menu item and a featured panel. |
 | [![Property search](assets/screenshots/properties.png)](assets/screenshots/properties.png) **Property search** | Search icon wired inside the keyword filter, with type, location and budget filters. |
 | [![Property detail](assets/screenshots/property-detail.png)](assets/screenshots/property-detail.png) **Property detail** | Detail header with price, badges, gallery and the enquiry sidebar. |
 | [![Image lightbox](assets/screenshots/lightbox.png)](assets/screenshots/lightbox.png) **Image lightbox** | Full image preview with zoom, previous/next, thumbnails, download and open-original controls on desktop and mobile. |
 | [![Location map](assets/screenshots/property-map.png)](assets/screenshots/property-map.png) **Location map** | OpenStreetMap fallback when Google Maps isn't configured; Google Maps Embed API is used when configured. |
-| [![Footer & newsletter](assets/screenshots/footer-newsletter.png)](assets/screenshots/footer-newsletter.png) **Footer & newsletter** | Footer strip banner, inline newsletter form and footer links. |
+| [![Footer & newsletter](assets/screenshots/footer-newsletter.png)](assets/screenshots/footer-newsletter.png) **Footer & newsletter** | Integrated footer newsletter band with inline signup, privacy note and footer links. |
+| [![Newsletter signup](assets/screenshots/newsletter-panel.png)](assets/screenshots/newsletter-panel.png) **Newsletter signup** | Rich public newsletter panel with a labelled email field, subscribe button and privacy note. |
 
 ### Content, email, banners and media
 
