@@ -2,7 +2,7 @@
 
 **Property with perspective.** A complete, dynamically branded real-estate platform built with Django 5.2 — public website, client account centre, staff console, Content Studio, Email Studio, Banner Studio, media library, commerce, services, newsletter, support, analytics and licensing.
 
-![Django 5.2](assets/badges/django.svg) ![Python 3.12+](assets/badges/python.svg) ![Tests 444 passing](assets/badges/tests.svg) ![Locales 6 · RTL](assets/badges/locales.svg) ![Version 1.0.0](assets/badges/version.svg) ![Editions Dakidarts® · Codester](assets/badges/edition.svg) ![Maps Google · OpenStreetMap](assets/badges/maps.svg) ![Responsive Desktop · Mobile](assets/badges/responsive.svg)
+![Django 5.2](assets/badges/django.svg) ![Python 3.12+](assets/badges/python.svg) ![Tests 452 passing](assets/badges/tests.svg) ![Locales 6 · RTL](assets/badges/locales.svg) ![Version 1.0.0](assets/badges/version.svg) ![Editions Dakidarts® · Codester](assets/badges/edition.svg) ![Maps Google · OpenStreetMap](assets/badges/maps.svg) ![Responsive Desktop · Mobile](assets/badges/responsive.svg)
 
 ## Overview
 
